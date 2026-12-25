@@ -25,7 +25,7 @@ Kotlin, Jetpack Compose, Navigation Compose, Room, Firebase Firestore, Retrofit,
 4. Run on emulator or physical device (minSdk 24, internet + location permission required).
 
 ### VSR Video
-https://youtu.be/VIDEO_ID_PROJECT2
+(https://youtu.be/M3alnF3WPjM)
 
 ### Author
 Khairun Yasmin Nabila Binti Ramli (A209532)  
